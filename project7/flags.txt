@@ -1,3 +1,8 @@
 flag0:b5219d06a28cdc20
+flag1:346f38b23cb9867e
+flag4:ea574b426a45fa54
+flag5:e5b65dcd9a4d4961
 flag6:b88a32374c2ed35c
+flag7:652acbde6d15ebc4
 flag8:fbb33084b4f14d8e
+flag9:bbaa9ad1630041f9
